@@ -3,7 +3,7 @@
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> More about me:
 - 👩‍💻 LLM Research Scientist<br>
-- 🏛️ Master(2024-2026) of Data Science<br>
+- 🏛️ Master of Data Science (2024-2026)<br>
 - 👾 My skills: NLP, LLM, LLM Unlearning, AI Safety <br>
 
 ### 💌 Contact with me:
