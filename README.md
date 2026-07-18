@@ -13,5 +13,9 @@
 - [My Scholar](https://scholar.google.com/citations?user=-o1ucmoAAAAJ&hl=en)<br>
 - [My Linkedin](https://www.linkedin.com/in/anna-borisiuk-76048b289/)
 
-### 🦾Stats:
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Anya-wUw&layout=compact&show_icons=true&theme=material-palenight)](https://github.com/Anya-wUw/github-readme-stats)
+<!-- ### 🦾Stats: -->
+[![Anya-wUw's GitHub stats](https://github-stats-extended.vercel.app/api?username=Anya-wUw&show_icons=true&theme=material-palenight)](https://github.com/stats-organization/github-stats-extended)
+
+<!--
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Anya-wUw&layout=compact&theme=material-palenight)](https://github.com/stats-organization/github-stats-extended)
+ -->
