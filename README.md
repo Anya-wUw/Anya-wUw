@@ -11,7 +11,8 @@
 
 ### 🌐 Social Media:
 - [My Scholar](https://scholar.google.com/citations?user=-o1ucmoAAAAJ&hl=en)<br>
-- [My Linkedin](https://www.linkedin.com/in/anna-borisiuk-76048b289/)
+- [My Linkedin](https://www.linkedin.com/in/anna-borisiuk-76048b289/)<br>
+- [My Research Blog]([https://www.linkedin.com/in/anna-borisiuk-76048b289/](https://anya-wuw.github.io/unlearning-journey/))
 
 <!-- ### 🦾Stats: -->
 
